@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "created_at": "2026-04-14T14:15:02.302Z",
+      "updated_at": "2026-04-14T14:15:02.302Z",
+      "name": "Admin",
+      "email": "admin@ifain.org",
+      "password_hash": "$2a$10$jto8VWZQeShoxlLE8sGJEe18Sa3P6EOpo5BmT.k4nOJgsgodIw.zC",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "created_at": "2026-04-14T14:15:02.381Z",
+      "updated_at": "2026-04-14T14:15:02.381Z",
+      "name": "Prof. Igumbor",
+      "email": "igumbor@ifain.org",
+      "password_hash": "$2a$10$1EbHUVEIwJVMxs8I4yRzreAWnWe2v8XFon7SRRT7MBQRaoHYAYooq",
+      "role": "pi"
+    },
+    {
+      "id": 3,
+      "created_at": "2026-04-14T14:15:02.472Z",
+      "updated_at": "2026-04-14T14:15:02.472Z",
+      "name": "Grants Manager",
+      "email": "grants@ifain.org",
+      "password_hash": "$2a$10$W9iOUfvADH3426ic8L1L..AlHj.jDbprEoNMw.8xXqiC2UaZjYZDO",
+      "role": "grants_lead"
+    },
+    {
+      "id": 4,
+      "created_at": "2026-04-14T14:15:02.571Z",
+      "updated_at": "2026-04-14T14:15:02.571Z",
+      "name": "Finance Officer",
+      "email": "finance@ifain.org",
+      "password_hash": "$2a$10$C0ODPKObQDgfbR1IRCu5POsxbbOWejN9S3ULQl7kGlMFdM8QWaqXS",
+      "role": "finance"
+    },
+    {
+      "id": 5,
+      "created_at": "2026-04-14T14:15:02.658Z",
+      "updated_at": "2026-04-14T14:15:02.658Z",
+      "name": "Research Coord.",
+      "email": "research@ifain.org",
+      "password_hash": "$2a$10$6YMJywqQMzmiWgG.OAdyJeHu.YSdeA62lk7yLiA2Ll3QguPuh5fOy",
+      "role": "coordinator"
+    }
+  ],
+  "nextId": 6
+}
